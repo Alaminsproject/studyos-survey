@@ -1,0 +1,6 @@
+{
+  "name": "StudyOS - Official Website & Student Survey",
+  "description": "From Distracted to Disciplined. Official website, feature showcase, and student survey for StudyOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
