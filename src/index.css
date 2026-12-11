@@ -3,17 +3,32 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Hind Siliguri', 'Noto Sans Bengali', 'Siyam Rupali', 'Kalpurush', 'Vrinda', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body,
+  button,
+  input,
+  select,
+  textarea,
+  label,
+  p,
+  span,
+  a,
+  li,
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Plus Jakarta Sans', 'Hind Siliguri', 'Noto Sans Bengali', 'Siyam Rupali', 'Kalpurush', 'Vrinda', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-feature-settings: normal;
   }
 
   h1, h2, h3, .font-display {
-    font-family: 'Hind Siliguri', 'Plus Jakarta Sans', system-ui, sans-serif;
     text-wrap: balance;
-  }
-
-  .font-mono-num {
-    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
-    font-variant-numeric: tabular-nums;
   }
 }
 
